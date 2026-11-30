@@ -1,7 +1,7 @@
 Aryan Negi — Backend & Distributed Systems Engineer
 ===================================================
 
-New Delhi, India | B.Sc. (Hons.) Computer Science, Sri Venkateswara College, Delhi University ('28)
+New Delhi, India | B.Sc. (Hons.) Computer Science, RAjdhani College, Delhi University ('28)
 
 **Links:** [Portfolio](https://negi-needs-a-job.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/aryannegi29/) | [aryannegiofficial@gmail.com](mailto:aryannegiofficial@gmail.com)
 
@@ -15,6 +15,6 @@ Selected Systems & Architecture
 Core Stack
 ----------
 
-- **Languages & Runtimes:** Python 3.12, TypeScript, Node.js, SQL, C++, Bash
+- **Languages & Runtimes:** Python 3.12, TypeScript, Node.js, SQL, , Bash
 - **Frameworks:** FastAPI, Express, Next.js, React, Django
-- **Data & Infrastructure:** PostgreSQL (`pgvector`), Redis (Lua scripting, BullMQ), Docker, Linux, Prometheus, Grafana
+- **Data & Infrastructure:** PostgreSQL (`pgvector`), Redis (Lua scripting, BullMQ), Docker, Linux,  
